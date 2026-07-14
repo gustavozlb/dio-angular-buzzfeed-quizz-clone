@@ -1,55 +1,61 @@
 {
-  "title":"Você seria um heroi ou vilão ?",
-  "questions":[
+  "title": "Qual criatura mágica você seria?",
+  "questions": [
     {
-      "id":1,
-      "question": "Qual super poder você escolheria ?",
-      "options":[
-        {"id": 1, "name":"Raios-Lasers", "alias":"A"},
-        {"id": 2, "name":"Voar", "alias":"B"},
-        {"id": 3, "name":"Explodir coisas", "alias":"A"},
-        {"id": 4, "name":"Curar feridas", "alias":"B"},
-        {"id": 5, "name":"Soltar fogo pelas mãos", "alias":"A"}
+      "id": 1,
+      "question": "Qual poder mágico você escolheria?",
+      "options": [
+        {"id": 1, "name": "Controlar os elementos da natureza", "alias": "C"},
+        {"id": 2, "name": "Curar e proteger os outros", "alias": "A"},
+        {"id": 3, "name": "Transformar-se em qualquer criatura", "alias": "D"},
+        {"id": 4, "name": "Lançar feitiços sombrios e ilusões", "alias": "B"}
       ]
     },
     {
-      "id":2,
-      "question": "Quem você salvaria primeiro ?",
-      "options":[
-        {"id": 1, "name":"Crianças", "alias":"A"},
-        {"id": 2, "name":"Idosos", "alias":"A"},
-        {"id": 3, "name":"Não saberia escolher", "alias":"B"}
+      "id": 2,
+      "question": "Onde você se sentiria mais em casa?",
+      "options": [
+        {"id": 1, "name": "Floresta encantada", "alias": "B"},
+        {"id": 2, "name": "Campos floridos e ensolarados", "alias": "D"},
+        {"id": 3, "name": "Montanhas cobertas de neblina", "alias": "A"},
+        {"id": 4, "name": "Caverna sombria e misteriosa", "alias": "C"}
       ]
     },
     {
-      "id":3,
-      "question": "Qual a sua maior preocupação ao enfretar outro super ser ?",
-      "options":[
-        {"id": 1, "name":"Não destruir prédios", "alias":"B"},
-        {"id": 2, "name":"Socar a cara do inimigo", "alias":"A"},
-        {"id": 3, "name":"Não sujar meu traje", "alias":"A"},
-        {"id": 4, "name":"Não deixar ninguém se ferir", "alias":"B"}
+      "id": 3,
+      "question": "Como você reagiria diante de um inimigo poderoso?",
+      "options": [
+        {"id": 1, "name": "Usaria magia elemental para derrotá-lo", "alias": "A"},
+        {"id": 2, "name": "Tentaria negociar a paz", "alias": "C"},
+        {"id": 3, "name": "Criaria uma ilusão para enganá-lo", "alias": "B"},
+        {"id": 4, "name": "Invocaria forças sombrias", "alias": "D"}
       ]
     },
     {
-      "id":4,
-      "question": "Qual o seu maior foco ?",
-      "options":[
-        {"id": 1, "name":"Ficar rico com poderes", "alias":"A"},
-        {"id": 2, "name":"Salvar a cidade", "alias":"B"}
+      "id": 4,
+      "question": "Qual seria seu maior objetivo no mundo mágico?",
+      "options": [
+        {"id": 1, "name": "Manter o equilíbrio da natureza", "alias": "D"},
+        {"id": 2, "name": "Proteger os seres e espalhar bondade", "alias": "B"},
+        {"id": 3, "name": "Descobrir segredos ocultos e antigos", "alias": "C"},
+        {"id": 4, "name": "Dominar todos os reinos mágicos", "alias": "A"}
       ]
     },
     {
-      "id":5,
-      "question": "Qual o seu apelido de super ser ?",
-      "options":[
-        {"id": 1, "name":"O Terrivel", "alias":"A"},
-        {"id": 2, "name":"Amigo da vizinhança", "alias":"B"}
+      "id": 5,
+      "question": "Qual desses lugares te atrai mais?",
+      "options": [
+        {"id": 1, "name": "Lagos cristalinos", "alias": "C"},
+        {"id": 2, "name": "Jardins floridos", "alias": "A"},
+        {"id": 3, "name": "Ruínas antigas", "alias": "D"},
+        {"id": 4, "name": "Castelos sombrios", "alias": "B"}
       ]
     }
   ],
-  "results":{
-    "A": "Você muito provavelmente seria um super vilão!",
-    "B": "Você muito provavelmente seria um super Herói!"
+  "results": {
+    "A": "Você seria um Dragão — misterioso, ancestral e cheio de poder oculto.",
+    "B": "Você seria um Feiticeiro das Sombras — astuto, enigmático e dominador das artes sombrias.",
+    "C": "Você seria um Elfo — conectado à natureza, sábio e guardião das florestas.",
+    "D": "Você seria uma Fada — protetora, alegre e espalhadora de luz e esperança."
   }
 }
