@@ -1,70 +1,85 @@
-.quizz__container{
-  width: 80%;
-  margin: auto;
-  margin-top: 20px;
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
-.quizz_logo{
+.quizz__container {
+  width: 80%;
+  max-width: 900px;
+  margin: 20px auto 0;
+}
+
+.quizz_logo {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  text-align: center;
   margin-bottom: 10px;
 }
 
-.quizz_logo > h3{
+.quizz_logo > h3 {
   margin-top: 20px;
 }
 
-.quizz_questions{
+.quizz_logo img {
+  max-width: 100%;
+  height: auto;
+}
+
+.quizz_questions {
   display: flex;
   justify-content: center;
   align-items: center;
-  border:1px solid #4224d9;
+  text-align: center;
+  border: 1px solid #4224d9;
   border-radius: 8px;
   background-color: #644ED2;
   width: 100%;
-  height: 200px;
-  font-size: 20px;
-  font-family: 'Segoe UI';
+  min-height: 200px;
+  padding: 20px;
+  font-size: clamp(16px, 2.5vw, 20px);
+  font-family: 'Segoe UI', sans-serif;
   margin-bottom: 20px;
 }
 
-.quizz_options{
+.quizz_options {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  margin: auto;
-  margin-bottom: 20px;
+  gap: 10px;
+  margin: 0 auto 20px;
 }
 
-.btn-option{
+.btn-option {
   background-color: transparent;
   border-radius: 8px;
   border: 1px solid #18ab29;
-  width: 50%;
-  display: inline-block;
+  flex: 1 1 calc(50% - 10px);
+  min-width: 0;
   cursor: pointer;
   color: #ffffff;
-  font-family: Arial;
-  font-size: 17px;
-  padding: 16px 31px;
+  font-family: Arial, sans-serif;
+  font-size: clamp(15px, 2.2vw, 17px);
+  padding: 16px 20px;
   text-decoration: none;
   text-shadow: 0px 1px 0px #2f6627;
+  overflow-wrap: anywhere;
 }
 
-.btn-option:hover{
+.btn-option:hover {
   background-color: #5cbf2a;
 }
 
-.btn-option:active{
+.btn-option:active {
   position: relative;
-  top:1px;
+  top: 1px;
 }
 
-.quizz_results{
+.quizz_results {
   width: 100%;
-  height: 350px;
+  min-height: 350px;
   background-color: #1F0539;
   border-radius: 10px;
   padding: 30px;
@@ -72,4 +87,38 @@
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  text-align: center;
+}
+
+.quizz_results img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Tablets e celulares */
+@media (max-width: 768px) {
+  .quizz__container {
+    width: 92%;
+  }
+
+  .quizz_questions {
+    min-height: 160px;
+  }
+
+  .quizz_results {
+    padding: 20px;
+    min-height: 280px;
+  }
+}
+
+/* Celulares pequenos: opções uma embaixo da outra */
+@media (max-width: 480px) {
+  .btn-option {
+    flex: 1 1 100%;
+  }
+
+  .quizz_questions {
+    min-height: 130px;
+    padding: 15px;
+  }
 }
